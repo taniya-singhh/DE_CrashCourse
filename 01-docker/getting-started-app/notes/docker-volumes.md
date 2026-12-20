@@ -12,7 +12,7 @@ Docker volumes allow data to exist independently of a container.
 ### Volumes
 - Managed by Docker.
 - Exist independently of containers.
-- Useful for persistent application data.
+- Useful for persistent application data.     
 
 ### Bind Mounts
 - Connect a directory or file on the host machine to a container.
@@ -22,7 +22,7 @@ Docker volumes allow data to exist independently of a container.
 - Store data in memory.
 - Temporary storage; data does not persist after the container stops.
 
-## 3. Understanding Our To-Do Application
+## 3. Understanding Our To-Do. Application
 
 Our application uses Node.js and SQLite.
 
