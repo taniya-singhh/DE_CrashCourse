@@ -1,4 +1,4 @@
-
+           
 # Docker Data Persistence Using Volumes
 
 ## 1. Why Do We Need Data Persistence?
@@ -22,7 +22,8 @@ Docker volumes allow data to exist independently of a container.
 - Store data in memory.
 - Temporary storage; data does not persist after the container stops.
 
-## 3. Understanding Our To-Do. Application
+## 3. Understanding Our To-Do.    
+Application
 
 Our application uses Node.js and SQLite.
 
